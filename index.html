@@ -26,10 +26,14 @@
     <a href="#top" class="nav-brand">✦ altynai</a>
     <div class="nav-links">
       <a href="#about">about</a>
+      <a href="#education">edu</a>
+      <a href="#research">research</a>
       <a href="#projects">projects</a>
-      <a href="#quests">quests</a>
+      <a href="#quests">experience</a>
+      <a href="#leadership">leadership</a>
+      <a href="#athletics">athletics</a>
       <a href="#skills">skills</a>
-      <a href="#lore">lore</a>
+      <a href="#lore">quest log</a>
       <a href="#contact">contact</a>
     </div>
   </nav>
@@ -43,6 +47,7 @@
           <p class="kicker">✦ welcome to my corner of the internet ✦</p>
           <h1>Hi, I'm Altynai Ruslanova</h1>
           <p class="tagline">CS &amp; Biology double major, part-time bug creator → full-time bug fixer.</p>
+          <p class="hero-sub">Knox College '28 · software, computational biology &amp; healthcare tech · NCAA sprinter</p>
 
           <!-- little terminal card: pure vibes -->
           <div class="terminal" role="img" aria-label="A pretend terminal describing Altynai">
@@ -52,9 +57,11 @@
             </div>
             <div class="terminal-body">
               <p><span class="prompt">$</span> whoami</p>
-              <p class="out">student · researcher · sprinter · perpetual learner</p>
+              <p class="out">student · researcher · sprinter · TA · hackathon organizer</p>
               <p><span class="prompt">$</span> status --now</p>
-              <p class="out">Current side quest: <span class="blink">surviving college_</span></p>
+              <p class="out">Modeling disease spread, organizing KnoxHacks 2027, <span class="blink">still sprinting_</span></p>
+              <p><span class="prompt">$</span> career --target</p>
+              <p class="out">Summer 2027 internships: software · data · comp bio · healthtech</p>
               <p><span class="prompt">$</span> fuel --check</p>
               <p class="out">Powered by caffeine and Stack Overflow ☕</p>
             </div>
@@ -86,11 +93,15 @@
           is convenient, because I've picked two majors that hand out those moments constantly.</p>
           <p>When I'm not debugging, I'm sprinting on the track, poking at biology, or teaching someone
           that yes, you <em>do</em> have to save the file first.</p>
+          <p>I build software, run computational experiments on disease spread, teach intro CS, organize a
+          hackathon, and sprint for Knox. The thread connecting it all: I like combining fields — code that
+          means something biological, and biology that benefits from good code.</p>
           <p class="whisper">Ctrl + Z unfortunately doesn't work in real life. Believe me, I've tried.</p>
         </div>
         <ul class="fun-facts">
           <li><span>🏃‍♀️</span> NCAA sprinter (60m / 100m / 200m)</li>
           <li><span>🧬</span> Fluent in Python <em>and</em> mitochondria</li>
+          <li><span>🧪</span> Richter Grant researcher: epidemic modeling in Python</li>
           <li><span>🗣️</span> Speaks Russian, Kyrgyz &amp; English</li>
           <li><span>🏆</span> First hackathon → first place. No pressure for the next one.</li>
           <li><span>☕</span> Blood type: probably espresso</li>
@@ -100,64 +111,146 @@
 
     <!-- ============================ EDUCATION ============================ -->
     <section class="education" id="education">
-      <h2><span class="h-badge">02</span> education</h2>
+      <h2><span class="h-badge">02</span> education <span class="subtitle">// character sheet</span></h2>
       <div class="edu-card">
         <div class="edu-icon">🎓</div>
         <div>
           <h3>B.S. Computer Science &amp; B.A. Biology</h3>
           <p class="edu-meta">Knox College — Galesburg, IL · 2024 – June 2028 (expected)</p>
-          <p class="edu-honor">Honors: Dean's List ✦</p>
+          <p class="edu-honor">Honors: Dean's List (multiple terms) ✦ · GPA 3.63 / 4.0</p>
+          <p>A deliberate double major: computer science for building and analyzing things, biology for
+          knowing what's worth building them for.</p>
           <p class="whisper">Double major energy: two textbooks, zero free weekends, infinite curiosity.</p>
         </div>
+      </div>
+
+      <h3 class="skill-cat">📚 coursework</h3>
+      <div class="course-grid">
+        <div class="lore-card"><span class="lore-tier">programming &amp; software engineering</span>
+          <ul class="plain"><li>CS 141 — Intro to Computer Science</li><li>CS 142 — Program Design &amp; Methodology</li><li>CS 220 — Applied Data Structures</li><li>CS 208 — Programming Languages</li><li>CS 214 — Introduction to Computing Systems</li><li>CS 292 — Software Development and Profession</li><li>CS 322 — Software Engineering</li><li>CS 335 — Interactive Design</li></ul></div>
+        <div class="lore-card"><span class="lore-tier">mathematics &amp; statistics</span>
+          <ul class="plain"><li>STAT 200 — Introductory Statistics</li><li>STAT 312 — Data Mining &amp; Statistical Computing</li><li>MATH 145 — Calculus I</li><li>MATH 175 — Discrete Mathematics</li></ul></div>
+        <div class="lore-card"><span class="lore-tier">biology &amp; chemistry</span>
+          <ul class="plain"><li>BIOL 110 — Evolution, Ecology, &amp; Biodiversity</li><li>BIOL 120 — Cell Biology and Physiology</li><li>BIOL 130 — Molecular Biology &amp; Genetics</li><li>BIOL 210 — Introduction to Research</li><li>BIOL 295H — Microscopy</li><li>CHEM 100A — General Chemistry I</li></ul></div>
+        <div class="lore-card"><span class="lore-tier">side quests &amp; breadth</span>
+          <ul class="plain"><li>ANSO 103 — Introduction to Sociology</li><li>MUS 125 — Digital Audio Production 1</li><li>MUS 216 — Music and Conflict</li><li>PREC 147 — Women Writing the World</li><li>IDIS 295E — Startup Term Introduction</li></ul></div>
+        </div>
+      <p class="whisper">Interests: computational biology · epidemiological modeling · data mining · statistics · machine learning · healthcare technology · clinical research · biological data analysis · human-computer interaction · software engineering</p>
+    </section>
+
+    <!-- ============================ RESEARCH ============================ -->
+    <section class="research" id="research">
+      <h2><span class="h-badge">03</span> research lab <span class="subtitle">// scientific missions</span></h2>
+
+      <article class="project-card feature">
+        <div class="project-head">
+          <span class="quest-tag main">⚔ main quest · active</span>
+          <span class="project-date">Jun 2026 – Present</span>
+        </div>
+        <h3>Computational Modeling of Regional Disease Spread</h3>
+        <p class="project-sub">Richter Grant Research · Knox College · Mentor: Prof. Matthew Jones-Rhoades 🔬</p>
+        <p>I'm building a Python simulator of influenza transmission across interconnected cities using an
+        <strong>SEIR</strong> compartment framework: Susceptible → Exposed → Infectious → Recovered. The
+        question driving it: how do regional connectivity and contact-network structure change how an outbreak
+        behaves?</p>
+
+        <h4>Research questions</h4>
+        <ul>
+          <li>How does regional connectivity affect epidemic spread?</li>
+          <li>How do clustered and regular contact structures differ?</li>
+          <li>How do bridges between clusters, or a few random connections, change outbreak behavior?</li>
+          <li>How do network structures shift attack rates, epidemic peaks, and outbreak duration?</li>
+        </ul>
+
+        <h4>The model &amp; simulator</h4>
+        <ul>
+          <li>Individuals are nodes in contact networks; disease spreads along edges within a city, and between cities via temporary multi-day travelers.</li>
+          <li>Contact models include random, Watts–Strogatz, well-mixed, daily-random and clustered.</li>
+          <li>Fully configuration-driven: city populations, travel matrices (including asymmetric), trip durations, transmission parameters, vaccination, isolation, seasonality.</li>
+          <li>Repeated seeded experiments (mean/std), parameter sensitivity sweeps exported to CSV, and visualization modes (network, cluster, heatmap, pie).</li>
+        </ul>
+
+        <h4>Preliminary results <span class="win-flag">100 experiments</span></h4>
+        <div class="table-wrap">
+          <table class="results-table">
+            <caption class="sr-only">Clustered vs regular network results over 100 experiments</caption>
+            <thead><tr><th>Metric</th><th>Clustered</th><th>Regular</th></tr></thead>
+            <tbody>
+              <tr><td>Mean attack rate</td><td>0.8806</td><td>0.2084</td></tr>
+              <tr><td>Mean peak infectious population</td><td>32.87</td><td>8.57</td></tr>
+              <tr><td>Mean peak day</td><td>41.14</td><td>24.33</td></tr>
+              <tr><td>Mean outbreak duration</td><td>83.71 days</td><td>52.66 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In a separate regional comparison (seeds 1000–1029), the maximum peak was 11 in the
+        regular–regular configuration and 4 in the clustered–regular configuration.</p>
+
+        <details class="more">
+          <summary>limitations &amp; what's next</summary>
+          <p>These are <strong>preliminary results from specific simulation configurations</strong>, not general
+          epidemiological conclusions. The model is a simplified abstraction, and parameters have not been
+          calibrated to real surveillance data. Next steps: broader sensitivity sweeps, more regional topologies,
+          and clearer visual summaries of how bridges between clusters shape transmission. Not published.</p>
+        </details>
+
+        <div class="tech-badges">
+          <span class="badge">Python</span><span class="badge">NumPy</span><span class="badge">SciPy</span>
+          <span class="badge">Matplotlib</span><span class="badge">NetworkX</span><span class="badge">CSV export</span>
+          <span class="badge">Epidemiological modeling</span>
+        </div>
+        <div class="project-links">
+          <a class="pill-btn tiny" href="https://github.com/april-hpxd/richter-sir-modeling" target="_blank" rel="noopener">⌨ code</a>
+        </div>
+      </article>
+
+      <div class="event">
+        <div class="event-head">
+          <h3>Research Participant &amp; Collaborator</h3>
+          <span class="quest-tag side">🔎 side quest · active</span>
+        </div>
+        <p class="event-meta">University of Chicago · Roman Family Center for Decision Research · PIMCO Decision Research Lab · Mar 2025 – Present</p>
+        <p>Take part in behavioral and decision-making research as a participant and collaborator within
+        academic research protocols. (Participant role, not study design or staff.)</p>
       </div>
     </section>
 
     <!-- ============================ PROJECTS ============================ -->
     <section class="projects" id="projects">
-      <h2><span class="h-badge">03</span> build log <span class="subtitle">// things I made appear</span></h2>
+      <h2><span class="h-badge">04</span> build log <span class="subtitle">// things I made appear</span></h2>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">all</button>
+        <button class="filter-btn" data-filter="software" aria-pressed="false">software</button>
+        <button class="filter-btn" data-filter="ml" aria-pressed="false">data &amp; ML</button>
+        <button class="filter-btn" data-filter="health" aria-pressed="false">health &amp; bio</button>
+        <button class="filter-btn" data-filter="web" aria-pressed="false">web</button>
+      </div>
+
+      <div class="award-banner">
+        <span class="achievement">🏅 ACHIEVEMENT UNLOCKED</span>
+        <strong>1st Place — FinTech Track · HackAugies 2026</strong>
+        <span>first hackathon · team of three · ~24 hours</span>
+      </div>
+
       <div class="project-grid">
 
-        <!-- Project 1: Disease Spread Simulation -->
-        <article class="project-card">
-          <div class="project-head">
-            <span class="quest-tag main">⚔ main quest · active</span>
-            <span class="project-date">Jun 2026 – Present</span>
-          </div>
-          <h3>Regional Disease Spread Simulator</h3>
-          <p class="project-sub">Knox College · Richter Grant 🔬</p>
-          <p>A Python simulation of influenza transmission built on the <strong>SIR epidemiological
-          model</strong> — modeling how disease spreads across interconnected cities using mobility
-          data and configurable travel parameters. Ran parameter-sensitivity experiments to see how
-          regional travel patterns bend the infection curve.</p>
-          <div class="tech-badges">
-            <span class="badge">Python</span>
-            <span class="badge">NumPy</span>
-            <span class="badge">SciPy</span>
-            <span class="badge">Matplotlib</span>
-            <span class="badge">Modeling</span>
-          </div>
-          <div class="project-links">
-            <a class="pill-btn tiny" href="https://github.com/april-hpxd" target="_blank" rel="noopener">⌨ code</a>
-          </div>
-        </article>
-
-        <!-- Project 2: Mindful Cart -->
-        <article class="project-card">
+        <article class="project-card" data-cat="software web ml">
           <div class="project-head">
             <span class="quest-tag boss">🏆 boss fight · won</span>
             <span class="project-date">Apr 2026</span>
           </div>
           <h3>Mindful Cart <span class="win-flag">1st place · FinTech</span></h3>
           <p class="project-sub">HackAugies @ Augustana College 🥇</p>
-          <p>An AI-assisted browser extension that nudges you toward healthier purchasing decisions
-          mid-shopping-spree. Co-built the core functionality with a team of three under a brutal
-          <strong>24-hour</strong> timeline — and somehow won the FinTech track on our first-ever
-          hackathon attempt.</p>
+          <p>A Chrome extension plus web app that gives you a 30-second pause before an online purchase. The
+          extension detects checkout and reads the item and price; the site asks about your mood and need, shows
+          what the purchase costs in hours of work, and leaves the decision to you. Optional AI-generated
+          summaries, with a rule-based fallback.</p>
+          <p><strong>My part:</strong> the browser extension and backend support. Teammates handled the backend
+          (Aigerim) and frontend (Bidoog).</p>
           <div class="tech-badges">
-            <span class="badge">JavaScript</span>
-            <span class="badge">Browser Extension</span>
-            <span class="badge">AI</span>
-            <span class="badge">Teamwork under fire</span>
+            <span class="badge">JavaScript</span><span class="badge">Chrome MV3</span><span class="badge">React + Vite</span>
+            <span class="badge">Express</span><span class="badge">AI</span>
           </div>
           <div class="hack-images">
             <img src="assets/hack_present.JPG" alt="Presenting Mindful Cart to the judges" class="gallery-img" data-src="assets/hack_present.JPG" loading="lazy" decoding="async" width="900" height="600" />
@@ -165,202 +258,303 @@
             <img src="assets/hack_win.jpg" alt="Winning first place" class="gallery-img" data-src="assets/hack_win.jpg" loading="lazy" decoding="async" width="900" height="600" />
           </div>
           <div class="project-links">
-            <a class="pill-btn tiny" href="https://github.com/april-hpxd" target="_blank" rel="noopener">⌨ code</a>
+            <a class="pill-btn tiny" href="https://github.com/moona-dance/mindfulcart" target="_blank" rel="noopener">⌨ code</a>
           </div>
         </article>
+
+        <article class="project-card" data-cat="health software">
+          <div class="project-head">
+            <span class="quest-tag side">🤝 party quest · coursework</span>
+            <span class="project-date">CS 322</span>
+          </div>
+          <h3>Atlas Clinical Trial App</h3>
+          <p class="project-sub">Team x292 · Knox College</p>
+          <p>A collaborative software-engineering project on a clinical-trial application, built by a CS 322
+          team on a shared full-stack codebase (FastAPI + SQLite backend, React + TypeScript frontend). It sits
+          right where my CS and biology interests meet. A team effort — not a solo build.</p>
+          <div class="tech-badges">
+            <span class="badge">Team SWE</span><span class="badge">TypeScript</span><span class="badge">React</span>
+            <span class="badge">FastAPI</span><span class="badge">SQLite</span>
+          </div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/Knox-College-Computer-Science/x292" target="_blank" rel="noopener">⌨ team repo</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="health software">
+          <div class="project-head">
+            <span class="quest-tag side">🧬 side quest · completed</span>
+            <span class="project-date">Haskell</span>
+          </div>
+          <h3>DNA Analyzer</h3>
+          <p class="project-sub">Personal project</p>
+          <p>A Haskell program that analyzes DNA strands: computes GC content, counts each nucleotide, and
+          searches a strand for given motifs.</p>
+          <div class="tech-badges"><span class="badge">Haskell</span><span class="badge">Bioinformatics basics</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/DNA-analyzer" target="_blank" rel="noopener">⌨ code</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="ml software">
+          <div class="project-head">
+            <span class="quest-tag side">🧪 experimental · course project</span>
+            <span class="project-date">AI201</span>
+          </div>
+          <h3>Provenance Guard</h3>
+          <p class="project-sub">AI201 Project 4</p>
+          <p>A Flask REST API that labels text as likely human, uncertain, or likely AI-generated. It combines four
+          signals — an LLM classifier, stylometric features, burstiness, and readability — into a weighted
+          ensemble, with a plain-language transparency label, an append-only audit log, and an appeals workflow.</p>
+          <div class="tech-badges"><span class="badge">Python</span><span class="badge">Flask</span><span class="badge">SQLite</span><span class="badge">LLM API</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/ai201-project4-provenance-guard" target="_blank" rel="noopener">⌨ code</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="ml">
+          <div class="project-head">
+            <span class="quest-tag side">🧪 experimental · course project</span>
+            <span class="project-date">AI201</span>
+          </div>
+          <h3>TakeMeter</h3>
+          <p class="project-sub">AI201 Project 3</p>
+          <p>A fine-tuned DistilBERT classifier that labels r/nba posts as analysis, hot take, or reaction, trained
+          on 224 hand-labeled examples and compared against a zero-shot Llama 3.3 70B baseline.</p>
+          <div class="tech-badges"><span class="badge">Python</span><span class="badge">DistilBERT</span><span class="badge">Fine-tuning</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/ai201-project3-takemeter" target="_blank" rel="noopener">⌨ code</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="ml software">
+          <div class="project-head">
+            <span class="quest-tag main">⚔ active · course project</span>
+            <span class="project-date">AI301</span>
+          </div>
+          <h3>PathReview</h3>
+          <p class="project-sub">AI301 · open-source contribution course</p>
+          <p>An AI-powered portfolio review assistant (RAG feedback, a multi-tool agent, safety guardrails). The
+          upstream project is a course repo; my work there is an open-source contribution, so check my fork and
+          coursework repo for exactly what I changed.</p>
+          <div class="tech-badges"><span class="badge">Python</span><span class="badge">RAG</span><span class="badge">Docker</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/pathreview" target="_blank" rel="noopener">⌨ fork</a>
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/ai301-coursework" target="_blank" rel="noopener">⌨ coursework</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="software web">
+          <div class="project-head">
+            <span class="quest-tag side">🧪 course project</span>
+            <span class="project-date">AI201</span>
+          </div>
+          <h3>CineLog</h3>
+          <p class="project-sub">AI201 Project 6 · simulated code review</p>
+          <p>A Flask + SQLAlchemy film-tracking app (films, collections, ratings) used as the codebase for a
+          simulated code-review project. The repo is the course starter, so I show it as a review exercise, not
+          something I built from scratch.</p>
+          <div class="tech-badges"><span class="badge">Python</span><span class="badge">Flask</span><span class="badge">SQLAlchemy</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/ai201-project6-cinelog-starter" target="_blank" rel="noopener">⌨ code</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="web software">
+          <div class="project-head">
+            <span class="quest-tag side">🎮 experimental</span>
+            <span class="project-date">web</span>
+          </div>
+          <h3>HILFER Workstation</h3>
+          <p class="project-sub">Playable prototype</p>
+          <p>A playable institutional-horror prototype set inside a fictional Windows 98 workstation, in vanilla
+          HTML, CSS, JavaScript and JSON with no build step. It's a game; it's also a lot of UI state management.</p>
+          <div class="tech-badges"><span class="badge">JavaScript</span><span class="badge">HTML/CSS</span></div>
+          <div class="project-links">
+            <a class="pill-btn tiny" href="https://github.com/april-hpxd/HILFER" target="_blank" rel="noopener">⌨ code</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="ml">
+          <div class="project-head">
+            <span class="quest-tag done">✓ coursework</span>
+            <span class="project-date">STAT 312</span>
+          </div>
+          <h3>Data Mining &amp; ML Coursework</h3>
+          <p class="project-sub">Knox College · STAT 312 · Data Mining &amp; Statistical Computing</p>
+          <p>Hands-on work in KNN, Naive Bayes, clustering (K-Means with Hopkins statistic and elbow method, PAM,
+          CLARA, agglomerative), market-basket analysis (Apriori, FP-Growth on an HDFS dataset), credit-card
+          fraud analysis, and local-LLM experiments with Ollama — including an Agno agent running a Gemma model
+          over a survey database. Academic assignments, not independent products.</p>
+          <div class="tech-badges"><span class="badge">Python</span><span class="badge">Ollama</span><span class="badge">Agno</span><span class="badge">SQL</span></div>
+        </article>
       </div>
+      <p class="whisper">Also on GitHub: Rock-Paper-Scissors, TodoApp, colorCatcher, egg-timer, lemon-number-guesser, and this website's own source — small experiments and practice builds.</p>
     </section>
 
-    <!-- ============================ QUEST LOG (student experience) ============================ -->
+    <!-- ============================ EXPERIENCE ============================ -->
     <section class="quests" id="quests">
-      <h2><span class="h-badge">04</span> quest log <span class="subtitle">// ongoing adventures</span></h2>
+      <h2><span class="h-badge">05</span> experience <span class="subtitle">// missions &amp; side jobs</span></h2>
       <div class="timeline">
 
         <div class="event">
-          <div class="event-head">
-            <h3>Research Participant &amp; Collaborator</h3>
-            <span class="quest-tag side">🔎 side quest · active</span>
-          </div>
-          <p class="event-meta">University of Chicago · PIMCO Decision Research Lab · Mar 2025 – Present</p>
-          <p>Take part in behavioral and decision-making research led by the Roman Family CDR,
-          contributing as both a study subject and collaborator inside real academic research protocols.</p>
+          <div class="event-head"><h3>Theatre Department Secretary</h3><span class="quest-tag endurance">● current</span></div>
+          <p class="event-meta">Knox College · Fall 2026</p>
+          <p>Campus administrative role supporting the Theatre Department.</p>
         </div>
 
         <div class="event">
-          <div class="event-head">
-            <h3>NCAA Track &amp; Field Athlete</h3>
-            <span class="quest-tag endurance">🏃‍♀️ endurance quest · active</span>
-          </div>
-          <p class="event-meta">Knox College · Jan 2025 – Present</p>
-          <p>Compete as a sprint runner in indoor and outdoor collegiate events — all while balancing a
-          double-major course load. Daily practice, strength conditioning, and the ongoing discovery of
-          exactly how many hours are (not) in a day.</p>
-          <div class="track-images">
-            <img src="assets/track1.jpg" alt="Track meet moment" class="gallery-img" data-src="assets/track1.jpg" loading="lazy" decoding="async" width="900" height="600" />
-            <img src="assets/track2.jpg" alt="Sprinting at a competition" class="gallery-img" data-src="assets/track2.jpg" loading="lazy" decoding="async" width="900" height="600" />
-            <img src="assets/profile_track.jpg" alt="Track team portrait" class="gallery-img" data-src="assets/profile_track.jpg" loading="lazy" decoding="async" width="900" height="600" />
-          </div>
+          <div class="event-head"><h3>Athletic Training Room Assistant</h3><span class="quest-tag endurance">● campus job</span></div>
+          <p class="event-meta">Knox College · Sports Medicine</p>
+          <p>Student worker in the athletic training room — a sports-medicine environment that happens to
+          overlap nicely with the biology side of my life.</p>
         </div>
 
-      </div>
-    </section>
-
-    <!-- ============================ WORK HISTORY (professional development) ============================ -->
-    <section class="work" id="work">
-      <h2><span class="h-badge">05</span> completed missions <span class="subtitle">// work history</span></h2>
-      <div class="timeline">
-
         <div class="event">
-          <div class="event-head">
-            <h3>Teaching Assistant — Intro to Computer Science</h3>
-            <span class="quest-tag done">✓ mission complete</span>
-          </div>
+          <div class="event-head"><h3>Teaching Assistant — Intro to Computer Science</h3><span class="quest-tag done">✓ mission complete</span></div>
           <p class="event-meta">Knox College · CS Department · Jan 2026 – Mar 2026</p>
-          <p>Ran weekly office hours, backed up lab sessions (debugging code, answering the "why won't
-          it run" questions, guiding assignments), and graded homework with detailed feedback for a
-          class of <strong>42 students</strong>.</p>
+          <p>Ran weekly office hours, supported lab sessions (debugging code, answering the "why won't it run"
+          questions, guiding assignments), and graded homework with feedback for a class of <strong>42 students</strong>.</p>
         </div>
 
         <div class="event">
-          <div class="event-head">
-            <h3>Substitute Teacher</h3>
-            <span class="quest-tag done">✓ mission complete</span>
-          </div>
-          <p class="event-meta">School №67 · Bishkek, Kyrgyzstan · 2022 – June 2024</p>
-          <p>Led English and Algebra classes of up to <strong>43 students</strong>, inventing games and
-          activities to make learning stick, and building genuine mentorship connections with younger
-          students. (Crowd control: unlocked.)</p>
+          <div class="event-head"><h3>Substitute Teacher</h3><span class="quest-tag done">✓ mission complete</span></div>
+          <p class="event-meta">School-Gymnasium №67 · Bishkek, Kyrgyzstan · 2022 – June 2024</p>
+          <p>Taught English and Algebra to classes of up to <strong>43 students</strong>, built interactive
+          exercises, and adapted explanations to different learning needs. (Crowd control: unlocked.)</p>
         </div>
 
         <div class="event">
-          <div class="event-head">
-            <h3>Banking Operations Intern</h3>
-            <span class="quest-tag done">✓ mission complete</span>
-          </div>
+          <div class="event-head"><h3>Banking Operations Intern</h3><span class="quest-tag done">✓ mission complete</span></div>
           <p class="event-meta">MBANK · Bishkek, Kyrgyzstan · Jun 2023 – Aug 2023</p>
-          <p>Greeted and directed customers to the right service desks, supported branch staff with
-          filing, scanning, and organizing documents, and helped prep promotional materials for new
-          banking products.</p>
+          <p>Assisted customers and directed them to the right service desks, supported branch staff with
+          filing, scanning and organizing documents, and helped with promotional materials for banking products.</p>
         </div>
 
-      </div>
-    </section>
-
-    <!-- ============================ SKILLS (RPG inventory) ============================ -->
-    <section class="skills" id="skills">
-      <h2><span class="h-badge">06</span> inventory <span class="subtitle">// equipped skills</span></h2>
-
-      <div class="skill-group">
-        <h3 class="skill-cat">⌨ Languages</h3>
-        <div class="cards">
-          <div class="card" data-lvl="Lv.9">Python</div>
-          <div class="card" data-lvl="Lv.7">Java</div>
-          <div class="card" data-lvl="Lv.6">C++</div>
-          <div class="card" data-lvl="Lv.6">SQL</div>
-          <div class="card" data-lvl="Lv.7">JavaScript</div>
-          <div class="card" data-lvl="Lv.6">React</div>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <h3 class="skill-cat">🧰 Frameworks &amp; Tools</h3>
-        <div class="cards">
-          <div class="card">NumPy</div>
-          <div class="card">SciPy</div>
-          <div class="card">Matplotlib</div>
-          <div class="card">Git &amp; GitHub</div>
-          <div class="card">Linux</div>
-          <div class="card">Docker</div>
-          <div class="card">VS Code</div>
-          <div class="card">IntelliJ IDEA</div>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <h3 class="skill-cat">🧠 Concepts</h3>
-        <div class="cards">
-          <div class="card">Algorithms</div>
-          <div class="card">Data Structures</div>
-          <div class="card">OOP</div>
-          <div class="card">Software Engineering</div>
-          <div class="card">Data Analysis</div>
-          <div class="card">Version Control</div>
-          <div class="card">Computational Modeling</div>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <h3 class="skill-cat">✦ Bonus Stats</h3>
-        <div class="cards">
-          <div class="card bonus">Russian 🗣️</div>
-          <div class="card bonus">Kyrgyz 🗣️</div>
-          <div class="card bonus">English 🗣️</div>
-          <div class="card bonus">Molecular Biology 🧬</div>
-          <div class="card bonus">Sprinting 🏃‍♀️</div>
-          <div class="card bonus">Teaching 📚</div>
+        <div class="event">
+          <div class="event-head"><h3>Other experience</h3><span class="quest-tag done">side jobs</span></div>
+          <ul>
+            <li><strong>Glovo — Delivery Courier:</strong> 4.87/5.00 customer rating.</li>
+            <li><strong>Real Image — Photographer's Assistant:</strong> photography help and customer-facing sales, about 75–90 photo frames a day.</li>
+            <li><strong>Home renovation:</strong> painting, wallpaper installation, minor appliance repairs.</li>
+            <li><strong>Community:</strong> volunteer technology tutoring and ecology lectures.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============================ RANDOM LORE / SIDE QUESTS ============================ -->
-    <section class="lore" id="lore">
-      <h2><span class="h-badge">07</span> random lore <span class="subtitle">// patch notes &amp; side quests</span></h2>
-
-      <!-- The campus job story, RPG-style -->
-      <div class="patch-note featured">
-        <div class="patch-head">
-          <span class="patch-ver">v2026.fall</span>
-          <span class="achievement">🏅 ACHIEVEMENT UNLOCKED</span>
-        </div>
-        <h3>"Triple Threat"</h3>
-        <p>Went job hunting on campus. Somehow aggro'd <strong>three job offers at once.</strong> 🎯</p>
-        <p>Survived the unexpectedly difficult boss battle titled <em>"Choosing"</em> (no walkthrough
-        exists) and equipped two roles:</p>
-        <ul class="quest-rewards">
-          <li>🩹 <strong>Sports Medicine Student Worker</strong></li>
-          <li>🎭 <strong>Theatre Department Secretary</strong></li>
+    <!-- ============================ LEADERSHIP ============================ -->
+    <section class="leadership" id="leadership">
+      <h2><span class="h-badge">06</span> leadership &amp; community <span class="subtitle">// guild business</span></h2>
+      <div class="event">
+        <div class="event-head"><h3>KnoxHacks 2027 — Organizer</h3><span class="quest-tag main">⚔ in progress</span></div>
+        <p class="event-meta">Knox College student hackathon · planning underway (event has not happened yet)</p>
+        <p>Helping stand up Knox's student hackathon from scratch:</p>
+        <ul>
+          <li>Building the preliminary executive team and recruiting organizers across five functional areas.</li>
+          <li>Coordinating student recruitment via Google Forms and Student Life; running intro info sessions.</li>
+          <li>Setting up Discord channels and leadership roles, plus regular general meetings.</li>
+          <li>Writing planning schedules and progress reports; organizing winter-break work toward having most major planning done by January.</li>
         </ul>
+        <p class="whisper">Skills in use: event organization, team coordination, recruitment, communication, project management.</p>
+      </div>
+      <div class="event">
+        <div class="event-head"><h3>Hackathon participant</h3><span class="quest-tag done">✓ unlocked</span></div>
+        <p>HackAugies 2026 was my first hackathon — and we took first place in the FinTech track with Mindful Cart.</p>
+      </div>
+    </section>
+
+    <!-- ============================ ATHLETICS ============================ -->
+    <section class="athletics" id="athletics">
+      <h2><span class="h-badge">07</span> athletics <span class="subtitle">// endurance quest</span></h2>
+      <div class="event">
+        <div class="event-head"><h3>NCAA Track &amp; Field — Sprinter</h3><span class="quest-tag endurance">🏃‍♀️ active</span></div>
+        <p class="event-meta">Knox College · Jan 2025 – Present · 60m · 100m · 200m</p>
+        <p>Training covers sprint mechanics, acceleration, max velocity, speed endurance, strength and
+        conditioning, and competition prep — alongside a double-major course load. I also train long jump
+        (about 3.5 m on a 14/16-step approach; a training mark, not a competition result).</p>
+        <div class="track-images">
+          <img src="assets/track1.jpg" alt="Track meet moment" class="gallery-img" data-src="assets/track1.jpg" loading="lazy" decoding="async" width="900" height="600" />
+          <img src="assets/track2.jpg" alt="Sprinting at a competition" class="gallery-img" data-src="assets/track2.jpg" loading="lazy" decoding="async" width="900" height="600" />
+          <img src="assets/profile_track.jpg" alt="Track team portrait" class="gallery-img" data-src="assets/profile_track.jpg" loading="lazy" decoding="async" width="900" height="600" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SKILLS ============================ -->
+    <section class="skills" id="skills">
+      <h2><span class="h-badge">08</span> inventory <span class="subtitle">// equipped skills</span></h2>
+
+      <div class="skill-group"><h3 class="skill-cat">⌨ Languages</h3><div class="cards">
+        <div class="card">Python</div><div class="card">Java</div><div class="card">C++</div><div class="card">SQL</div><div class="card">JavaScript</div><div class="card">Haskell</div>
+      </div></div>
+
+      <div class="skill-group"><h3 class="skill-cat">🧰 Frameworks &amp; Libraries</h3><div class="cards">
+        <div class="card">React</div><div class="card">NumPy</div><div class="card">SciPy</div><div class="card">Matplotlib</div><div class="card">NetworkX</div><div class="card">Flask</div><div class="card">Tkinter</div><div class="card">Pygame</div>
+      </div></div>
+
+      <div class="skill-group"><h3 class="skill-cat">🔧 Developer Tools</h3><div class="cards">
+        <div class="card">Git &amp; GitHub</div><div class="card">Linux</div><div class="card">Docker</div><div class="card">VS Code</div><div class="card">IntelliJ IDEA</div><div class="card">Browser extensions</div><div class="card">Google Analytics 4</div>
+      </div></div>
+
+      <div class="skill-group"><h3 class="skill-cat">🤖 AI Tools</h3><div class="cards">
+        <div class="card">Ollama</div><div class="card">Agno</div><div class="card">Gemma</div><div class="card">LLM agents</div><div class="card">AI-assisted development</div>
+      </div></div>
+
+      <div class="skill-group"><h3 class="skill-cat">🧠 Methods &amp; Concepts</h3><div class="cards">
+        <div class="card">Algorithms</div><div class="card">Data Structures</div><div class="card">OOP</div><div class="card">Software Engineering</div><div class="card">Data Analysis &amp; Visualization</div><div class="card">Statistics</div><div class="card">Data Mining</div><div class="card">Machine Learning fundamentals</div><div class="card">Computational Modeling</div><div class="card">Epidemiological Modeling</div>
+      </div></div>
+
+      <div class="skill-group"><h3 class="skill-cat">✦ Bonus Stats</h3><div class="cards">
+        <div class="card bonus">Teaching &amp; mentoring 📚</div><div class="card bonus">Technical communication</div><div class="card bonus">Teamwork</div><div class="card bonus">Research</div><div class="card bonus">Problem-solving</div><div class="card bonus">Time management</div><div class="card bonus">English 🗣️</div><div class="card bonus">Russian 🗣️</div><div class="card bonus">Kyrgyz 🗣️</div>
+      </div></div>
+      <p class="whisper">No fake XP bars: this is what I've actually used, not a claim of mastery.</p>
+    </section>
+
+    <!-- ============================ QUEST LOG / LORE ============================ -->
+    <section class="lore" id="lore">
+      <h2><span class="h-badge">09</span> quest log <span class="subtitle">// achievements, patch notes &amp; career target</span></h2>
+
+      <div class="patch-note featured">
+        <div class="patch-head"><span class="patch-ver">v2026.11</span><span class="achievement">🏅 CURRENT BUILD</span></div>
+        <h3>Next target: Summer 2027</h3>
+        <p>Looking for internships where software, data, and biology overlap: software engineering, data science
+        or analytics, research computing, computational biology / bioinformatics, healthcare and clinical-research
+        technology, and AI/ML.</p>
+      </div>
+
+      <div class="lore-grid">
+        <div class="lore-card"><span class="lore-tier">unlocked · 2026</span><h4>🥇 HackAugies 1st place</h4><p>FinTech track, first hackathon, Mindful Cart.</p></div>
+        <div class="lore-card"><span class="lore-tier">unlocked</span><h4>📜 Dean's List</h4><p>Knox College, multiple terms.</p></div>
+        <div class="lore-card"><span class="lore-tier">active · 2026</span><h4>🔬 Richter Grant</h4><p>Regional disease-spread modeling research.</p></div>
+        <div class="lore-card"><span class="lore-tier">unlocked · 2026</span><h4>👩‍🏫 TA for 42</h4><p>Intro CS teaching assistant.</p></div>
+        <div class="lore-card"><span class="lore-tier">loading · 2027</span><h4>🏗️ KnoxHacks 2027</h4><p>Organizing; not yet held.</p></div>
+        <div class="lore-card"><span class="lore-tier">unlocked</span><h4>🛵 Certified Speedrunner</h4><p>Glovo courier, 4.87/5.00 rating.</p></div>
+      </div>
+
+      <div class="patch-note">
+        <div class="patch-head"><span class="patch-ver">v2026.fall</span><span class="achievement">🏅 ACHIEVEMENT UNLOCKED</span></div>
+        <h3>"Triple Threat"</h3>
+        <p>Went job hunting on campus. Somehow aggro'd <strong>three job offers at once.</strong> 🎯 Survived the
+        unexpectedly difficult boss battle titled <em>"Choosing"</em> and equipped campus roles in sports
+        medicine and the Theatre Department.</p>
         <p class="whisper">Reward: résumé XP, questionable sleep schedule, and an even better campus map.</p>
       </div>
 
-      <!-- Older gigs reframed as flavor lore -->
-      <div class="lore-grid">
-        <div class="lore-card">
-          <span class="lore-tier">achievement · past life</span>
-          <h4>🛵 Certified Speedrunner</h4>
-          <p>Delivery courier @ Glovo. Held a <strong>4.87/5.00</strong> rating — basically an S-rank.</p>
-        </div>
-        <div class="lore-card">
-          <span class="lore-tier">achievement · past life</span>
-          <h4>🛠️ Home Renovation Arc</h4>
-          <p>Painting, wallpapering, minor appliance repair. Turns out debugging walls is also a thing.</p>
-        </div>
-        <div class="lore-card">
-          <span class="lore-tier">achievement · past life</span>
-          <h4>📸 Frame Merchant</h4>
-          <p>Photographer's assistant — sold 75–90 photo frames a day. Peak persuasion stats.</p>
-        </div>
-        <div class="lore-card">
-          <span class="lore-tier">achievement · past life</span>
-          <h4>🌱 Community Builder</h4>
-          <p>Volunteer tech tutor &amp; ecology lecturer. Making scary tech feel friendly since 2022.</p>
-        </div>
-      </div>
-
-      <!-- tasteful meme placeholders for Altynai to fill in later -->
       <div class="meme-shelf">
         <p class="shelf-label">✂ meme shelf (reserved for future chaos)</p>
         <div class="meme-grid">
-          <div class="meme-slot"><span>[ programmer meme goes here ]</span></div>
-          <div class="meme-slot"><span>[ cat reaction GIF ]</span></div>
-          <div class="meme-slot"><span>[ academic suffering meme ]</span></div>
+          <div class="meme-slot"><img src="assets/giphy.gif" alt="Animated giphy meme"></div>
+          <div class="meme-slot"><img src="assets/cat-smile.gif" alt="Smiling animated cat"></div>
+          <div class="meme-slot"><img src="assets/whats-app-russian.gif" alt="Animated Russian WhatsApp meme"></div>
         </div>
       </div>
     </section>
 
-    <!-- ============================ CONTACT ============================ -->
+    
+<!-- ============================ CONTACT ============================ -->
     <section class="contact" id="contact">
-      <h2><span class="h-badge">08</span> say hi <span class="subtitle">// press start</span></h2>
+      <h2><span class="h-badge">10</span> say hi <span class="subtitle">// press start</span></h2>
       <p class="contact-intro">Recruiter, classmate, or someone who also can't stop starting new
       projects — my inbox is open. I don't bite (unless it's a merge conflict).</p>
       <div class="contact-links">

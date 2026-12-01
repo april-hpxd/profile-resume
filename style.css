@@ -480,7 +480,7 @@ section {
 .lore-card h4 { margin: 0 0 6px; color: var(--brown); font-size: 1rem; }
 .lore-card p { font-size: 0.88rem; }
 
-/* meme placeholders */
+/* meme GIFs */
 .meme-shelf { margin-top: 26px; }
 .shelf-label { font-family: var(--font-pixel); font-size: 0.62rem; color: var(--tan); margin-bottom: 14px; }
 .meme-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
@@ -494,9 +494,10 @@ section {
   color: var(--tan);
   font-family: var(--font-term);
   font-size: 1.1rem;
-  padding: 12px;
+  padding: 0;
   transition: background 0.2s, color 0.2s, transform 0.2s;
 }
+.meme-slot img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .meme-slot:hover { transform: rotate(-1deg) scale(1.02); color: var(--brown); }
 
 /* ---------------- contact ---------------- */
@@ -621,3 +622,27 @@ section {
   .doodle, .blink, .achievement { animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== v2026.11 additions ===== */
+.hero-sub { font-family: var(--font-term); font-size: 1.25rem; margin: -.4rem 0 1rem; color: var(--brown); }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.nav-links { flex-wrap: wrap; }
+.project-card.feature { max-width: 100%; margin-bottom: 1.5rem; }
+.project-card h4 { font-family: var(--font-pixel); font-size: .8rem; margin: 1.1rem 0 .4rem; color: var(--brown); }
+.project-card ul, .event ul { padding-left: 1.2rem; line-height: 1.6; }
+.plain { list-style: none; padding: 0 !important; margin: .4rem 0 0; }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: .5rem 0 1rem; }
+.table-wrap { overflow-x: auto; }
+.results-table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.results-table th, .results-table td { padding: .5rem .7rem; border-bottom: 1px solid var(--tan-line); text-align: right; }
+.results-table th:first-child, .results-table td:first-child { text-align: left; }
+.results-table th { font-family: var(--font-pixel); font-size: .7rem; color: var(--brown); }
+details.more { margin: .8rem 0; background: var(--paper-2); border-radius: 14px; padding: .6rem 1rem; }
+details.more summary { cursor: pointer; font-family: var(--font-pixel); font-size: .75rem; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.filter-btn { font-family: var(--font-pixel); font-size: .72rem; padding: .45rem .9rem; border-radius: 999px; border: 2px solid var(--tan); background: var(--card); color: var(--ink); cursor: pointer; }
+.filter-btn.active, .filter-btn:hover, .filter-btn:focus-visible { background: var(--gold); outline: none; }
+.project-card[hidden] { display: none; }
+.award-banner { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; padding: .9rem 1.2rem; margin-bottom: 1.2rem; background: #fff1c9; border: 2px dashed var(--gold); border-radius: 18px; }
+.leadership .event, .athletics .event, .research .event { margin-top: 1rem; }
+@media (max-width: 720px) { .nav-links { gap: .3rem .6rem; font-size: .85rem; } }

@@ -173,3 +173,16 @@
   console.log("%c✦ oh hey, a fellow dev in the console ✦", style);
   console.log("%cPowered by caffeine and Stack Overflow. Try the Konami code ↑↑↓↓←→←→BA :)", "color:#6b4f33;font-family:monospace;");
 })();
+
+/* ---------- project filters ---------- */
+(function () {
+  var btns = document.querySelectorAll(".filter-btn");
+  var cards = document.querySelectorAll(".project-grid .project-card[data-cat]");
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.dataset.filter;
+      btns.forEach(function (x) { var on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on); });
+      cards.forEach(function (c) { c.hidden = !(f === "all" || c.dataset.cat.split(" ").indexOf(f) > -1); });
+    });
+  });
+})();
