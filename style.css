@@ -383,6 +383,8 @@ section {
 .event:hover { transform: translateX(6px); box-shadow: var(--shadow-sm); border-left-color: var(--berry); }
 .event-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .event-head h3 { margin: 0; font-size: 1.15rem; }
+.athletics .event-head h3 a { color: inherit; text-decoration-color: var(--tan); text-underline-offset: 3px; }
+.athletics .event-head h3 a:hover { color: var(--berry); }
 .event-meta { font-family: var(--font-term); font-size: 1.05rem; color: var(--tan); margin: 6px 0 10px; }
 .event p { font-size: 0.94rem; }
 
